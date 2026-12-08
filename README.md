@@ -1,11 +1,13 @@
 # Order Workflow System
-
+![Maven Build](https://github.com/archayasri01/order-workflow/actions/workflows/maven.yml/badge.svg)
 A Java 17 multi-module order management application built using **Clean Architecture**, **Maven**, and **JUnit 5**.
 
 ## Overview
 
 This project demonstrates an order lifecycle with business rules, domain events, dependency inversion, and independent adapters.
+## Architecture Diagram
 
+[View the Clean Architecture diagram](docs/architecture.md)
 ## Features
 
 - Create and manage orders
